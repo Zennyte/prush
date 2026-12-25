@@ -15,7 +15,7 @@ export function MenuBoard({ cats, w }: { cats: MCat[]; w: W }) {
       <div className="board-bar"><div className="seg tabs" role="tablist" aria-label={w.cats}>{cats.map((x, i) => <button type="button" role="tab" key={x.id} id={"tab" + x.id} aria-controls="mp" aria-selected={i === ci} tabIndex={i === ci ? 0 : -1} onClick={() => go(i)} onKeyDown={(e) => { const k = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (k) { const n = (ci + k + cats.length) % cats.length; go(n); document.getElementById("tab" + cats[n].id)?.focus(); } }}>{x.name}</button>)}</div>
         <label className="veg-only"><input type="checkbox" checked={veg} onChange={(e) => setVeg(e.target.checked)} />{w.vegOnly}</label></div>
       <div className="board-in">
-        <ul id="mp" role="tabpanel" aria-labelledby={"tab" + c.id} className="dishes" key={ci}>{items.map((i) => <Dish key={i.id} i={i} w={w} on={i.id === on} show={() => i.img && setOn(i.id)} />)}{!items.length && <li className="none">—</li>}</ul>
+        <div id="mp" role="tabpanel" aria-labelledby={"tab" + c.id}><ul className="dishes" key={ci}>{items.map((i) => <Dish key={i.id} i={i} w={w} on={i.id === on} show={() => i.img && setOn(i.id)} />)}{!items.length && <li className="none">—</li>}</ul></div>
         <div className="stage" aria-hidden="true">{all.map((i) => <Image key={i.id} src={i.img!} alt="" fill sizes="(max-width: 940px) 1px, 460px" className={i.id === on ? "on" : ""} unoptimized={i.img!.startsWith("/photo/")} />)}{cur && <p key={cur.id}>{cur.name}</p>}</div>
       </div>
     </div>
