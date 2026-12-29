@@ -1,5 +1,5 @@
 // Local development database: a real Postgres (from npm) on 127.0.0.1:5434 with the same schema and demo data
-// as production. Production uses Supabase; the app only needs DATABASE_URL, so the same code runs on both.
+// as production. Production uses Neon; the app only needs a database address, so the same code runs on both.
 import EmbeddedPostgres from "embedded-postgres";
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";

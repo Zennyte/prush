@@ -1,8 +1,8 @@
 import postgres from "postgres";
 import { dbUrl } from "./dburl.mjs";
 
-// Supabase's Vercel integration sets POSTGRES_URL (pooler, transaction mode, port 6543); DATABASE_URL is the manual option.
-const raw = process.env.DATABASE_URL || process.env.POSTGRES_URL || "postgres://postgres:postgres@127.0.0.1:5434/postgres";
+// NEON_DATABASE_URL is Neon's pooled address. The other two are the older Supabase addresses, used only while the first is missing.
+const raw = process.env.NEON_DATABASE_URL || process.env.DATABASE_URL || process.env.POSTGRES_URL || "postgres://postgres:postgres@127.0.0.1:5434/postgres";
 // keep only the connection itself: extra query flags in Supabase's URLs (e.g. supa=base-pooler.x) would be sent to
 // the server as session settings and refused; SSL is set below instead
 const u = new URL(dbUrl(raw));

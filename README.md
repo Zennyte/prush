@@ -1,16 +1,16 @@
 # Prush Grill & Bar
 
 Standalone restaurant site: public site (Albanian, English, German), menu, live table booking, owner panel, email and WhatsApp alerts.
-Next.js 16, Postgres (Supabase), hosted on Vercel.
+Next.js 16, Postgres (Neon), hosted on Vercel.
 
 ## Put it online
-1. **Database.** Create a Supabase project. Nothing to run by hand: the first deploy creates the tables and starting data (`scripts/migrate.mjs`). To change the database later, add `db/migrations/002_….sql`; it runs once on the next deploy.
-2. **Hosting.** Import this repository in Vercel. Connect the Supabase project to it (Vercel, Storage/Integrations), which sets `POSTGRES_URL`.
+1. **Database.** Create a Neon project. Nothing to run by hand: the first deploy creates the tables and starting data (`scripts/migrate.mjs`). To change the database later, add `db/migrations/002_….sql`; it runs once on the next deploy.
+2. **Hosting.** Import this repository in Vercel. Add `NEON_DATABASE_URL` (below).
 3. **Environment variables** in Vercel (Production):
 
 | Name | What it is |
 |---|---|
-| `POSTGRES_URL` or `DATABASE_URL` | Supabase connection string, "Transaction pooler" (port 6543) |
+| `NEON_DATABASE_URL` | Neon connection string with "Connection pooling" on. `POSTGRES_URL` or `DATABASE_URL` (Supabase) still work without it; with both, the first build copies everything from the old database, checks it, and uses Neon from then on |
 | `SETUP_CODE` | Any long phrase you invent. Needed once, to create the owner account |
 | `CRON_SECRET` | Another long random phrase. Protects the morning job |
 | `SITE_URL` | The real address, e.g. `https://prush.example` (used in email links) |

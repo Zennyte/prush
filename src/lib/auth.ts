@@ -9,7 +9,7 @@ const COOKIE = "prush_admin";
 const DAYS = 60; // people stay signed in on their own phone or computer
 // Signing key: SESSION_SECRET if set, otherwise derived from the database URL (which is already secret),
 // so the site needs no extra setup.
-const KEY = process.env.SESSION_SECRET || createHash("sha256").update((process.env.DATABASE_URL || process.env.POSTGRES_URL || "local-dev").trim() + ":prush-session").digest("hex");
+const KEY = process.env.SESSION_SECRET || createHash("sha256").update((process.env.NEON_DATABASE_URL || process.env.DATABASE_URL || process.env.POSTGRES_URL || "local-dev").trim() + ":prush-session").digest("hex");
 
 export function hashPassword(pw: string) {
   const salt = randomBytes(16).toString("base64url");
