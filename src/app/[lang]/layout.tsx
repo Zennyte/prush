@@ -1,4 +1,6 @@
 import "../site.css";
+import "../alt.css";
+import { cookies } from "next/headers";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -31,9 +33,9 @@ export default async function LangLayout({ children, params }: P & { children: R
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   for (const f of FONTS) preload(`/${f}.woff2`, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
-  const l = lang as Lang, { company: co } = await getSettings();
+  const l = lang as Lang, { company: co } = await getSettings(), mode = (await cookies()).get("mode")?.value === "alt" ? "alt" : undefined;
   return (
-    <html lang={l}>
+    <html lang={l} data-mode={mode}>
       <body>
         <a className="skip" href="#main">{t(l, "skip")}</a>
         {!co.live && <div className="demo-bar">{t(l, "demo_bar")}</div>}

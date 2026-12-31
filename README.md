@@ -1,4 +1,4 @@
-# Prush Grill & Bar
+# Gacë Grill & Bar
 
 Standalone restaurant site: public site (Albanian, English, German), menu, live table booking, owner panel, email and WhatsApp alerts.
 Next.js 16, Postgres (Neon), hosted on Vercel.
@@ -27,7 +27,7 @@ Uses Meta's official WhatsApp Cloud API: a Meta developer app, a sending number 
 Set `WHATSAPP_TOKEN` and `WHATSAPP_PHONE_ID`. Meta charges per delivered message.
 Template: name `booking_alert`, category Utility, language Albanian (`sq`), body:
 
-> Prush: {{1}}. Kodi {{2}}. Koha: {{3}}, {{4}}. Klienti: {{5}}. Tavolina: {{6}}. Hapeni panelin për detajet.
+> Gacë: {{1}}. Kodi {{2}}. Koha: {{3}}, {{4}}. Klienti: {{5}}. Tavolina: {{6}}. Hapeni panelin për detajet.
 
 Other name or language: `WHATSAPP_TEMPLATE`, `WHATSAPP_TEMPLATE_LANG`. API version: `WHATSAPP_API_VERSION`.
 Without any of this, every booking in the panel and in the alert email has a button that opens WhatsApp with the message already written.

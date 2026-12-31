@@ -1,6 +1,6 @@
--- Starting data for Prush Grill & Bar. Goes in once, on the first deploy.
+-- Starting data for Gacë Grill & Bar. Goes in once, on the first deploy.
 insert into settings (key, value) values
-  ('company', '{"name": "Prush", "tagline": "Grill & Bar", "city": "Prishtinë", "address": "Rr. Agim Ramadani, Prishtinë", "email": "", "phone": "", "whatsapp": "", "instagram": "", "mapUrl": "", "live": false}'),
+  ('company', '{"name": "Gacë", "tagline": "Grill & Bar", "city": "Prishtinë", "address": "Rr. Agim Ramadani, Prishtinë", "email": "", "phone": "", "whatsapp": "", "instagram": "", "mapUrl": "", "live": false}'),
   ('booking', '{"slotMinutes": 30, "stay": 120, "stayBig": 150, "bigFrom": 5, "lastSeating": 90, "noticeMinutes": 60, "daysAhead": 30, "maxParty": 8, "hold": 15, "cancelMinutes": 0}'),
   ('notify', '{"email": "", "whatsapp": "", "customerEmails": true, "dailySummary": true}')
 on conflict (key) do nothing;
@@ -18,7 +18,7 @@ insert into menu_items (category_id, name_sq, name_en, name_de, desc_sq, desc_en
   (2,'Tagliata viçi','Beef tagliata','Rindertagliata','Filetë e prerë hollë, rukolë, parmixhan, balsamik.','Thinly sliced fillet, rocket, parmesan, balsamic.','Dünn geschnittenes Filet, Rucola, Parmesan, Balsamico.',16,false,'milk,sulphites',null,false,6),
   (2,'Bërxolla qengji','Lamb chops','Lammkoteletts','Rozmarinë, hudhër, kos me nenexhik.','Rosemary, garlic, mint yoghurt.','Rosmarin, Knoblauch, Minzjoghurt.',15,false,'milk','/img/lamb.jpg',true,7),
   (2,'Qebapa të shtëpisë','House qebapa','Hausgemachte Qebapa','10 copë, ajvar, qepë, bukë e pjekur në prush.','10 pieces, ajvar, onion, flatbread from the embers.','10 Stück, Ajvar, Zwiebel, Fladenbrot aus der Glut.',6,false,'gluten',null,false,8),
-  (2,'Smash burger Prush','Prush smash burger','Prush Smash Burger','Dy copa mishi, çedar i maturuar, salca e shtëpisë, patate.','Double patty, aged cheddar, house sauce, fries.','Doppeltes Patty, gereifter Cheddar, Haussauce, Pommes.',8,false,'gluten,milk,egg,mustard','/img/burger.jpg',false,9),
+  (2,'Smash burger Gacë','Gacë smash burger','Gacë Smash Burger','Dy copa mishi, çedar i maturuar, salca e shtëpisë, patate.','Double patty, aged cheddar, house sauce, fries.','Doppeltes Patty, gereifter Cheddar, Haussauce, Pommes.',8,false,'gluten,milk,egg,mustard','/img/burger.jpg',false,9),
   (3,'Levrek në prush','Sea bass on the embers','Wolfsbarsch aus der Glut','Gjalpë me limon, zarzavate të freskëta.','Lemon butter, fresh greens.','Zitronenbutter, frisches Gemüse.',14,false,'fish,milk','/img/seabass.jpg',true,10),
   (3,'Karkaleca me hudhër','Garlic prawns','Knoblauchgarnelen','Djegës, verë e bardhë, bukë e thekur.','Chilli, white wine, toasted bread.','Chili, Weißwein, geröstetes Brot.',11,false,'shellfish,gluten,sulphites',null,false,11),
   (4,'Tagliatelle me tartuf','Truffle tagliatelle','Trüffel-Tagliatelle','Krem tartufi, parmixhan, piper i zi.','Truffle cream, parmesan, black pepper.','Trüffelcreme, Parmesan, schwarzer Pfeffer.',10,true,'gluten,milk,egg','/img/pasta.jpg',false,12),
@@ -26,7 +26,7 @@ insert into menu_items (category_id, name_sq, name_en, name_de, desc_sq, desc_en
   (5,'Fondant çokollate','Chocolate fondant','Schokoladen-Fondant','Çokollatë e zezë e ngrohtë, akullore vanilje.','Warm dark chocolate, vanilla ice cream.','Warme dunkle Schokolade, Vanilleeis.',4.5,true,'gluten,milk,egg','/img/fondant.jpg',false,14),
   (5,'Tiramisu','Tiramisu','Tiramisu','Mascarpone, kafe espresso, kakao.','Mascarpone, espresso, cocoa.','Mascarpone, Espresso, Kakao.',4,true,'gluten,milk,egg',null,false,15),
   (5,'Panna cotta me fiq','Panna cotta with figs','Panna cotta mit Feigen','Fiq të karamelizuar, mjaltë.','Caramelised figs, honey.','Karamellisierte Feigen, Honig.',4,true,'milk',null,false,16),
-  (6,'Prush Old Fashioned','Prush Old Fashioned','Prush Old Fashioned','Burbon i tymosur, mjaltë, portokall. Koktej i shtëpisë.','Smoked bourbon, honey, orange. Our house cocktail.','Geräucherter Bourbon, Honig, Orange. Unser Hauscocktail.',8,false,'','/img/signature.jpg',false,17),
+  (6,'Gacë Old Fashioned','Gacë Old Fashioned','Gacë Old Fashioned','Burbon i tymosur, mjaltë, portokall. Koktej i shtëpisë.','Smoked bourbon, honey, orange. Our house cocktail.','Geräucherter Bourbon, Honig, Orange. Unser Hauscocktail.',8,false,'','/img/signature.jpg',false,17),
   (6,'Negroni','Negroni','Negroni','Xhin, Campari, vermut i kuq.','Gin, Campari, red vermouth.','Gin, Campari, roter Wermut.',7,false,'sulphites','/img/negroni.jpg',false,18),
   (6,'Espresso Martini','Espresso Martini','Espresso Martini','Vodka, espresso, liker kafeje.','Vodka, espresso, coffee liqueur.','Wodka, Espresso, Kaffeelikör.',7,false,'','/img/espresso.jpg',false,19),
   (6,'Limonadë me borzilok','Basil lemonade','Basilikum-Limonade','Pa alkool. Limon, borzilok, sodë.','Alcohol-free. Lemon, basil, soda.','Alkoholfrei. Zitrone, Basilikum, Soda.',3.5,true,'',null,false,20);
@@ -34,14 +34,14 @@ insert into menu_items (category_id, name_sq, name_en, name_de, desc_sq, desc_en
 insert into content (key, sq, en, de) values
   ('hero.title', 'Gatuar në *prush* druri.', 'Cooked over *wood* embers.', 'Über *Holzglut* gegart.'),
   ('hero.lead', 'Mish, peshk dhe perime të pjekura ngadalë mbi prush ahu, me koktej të bëra në vend.', 'Meat, fish and vegetables slow-grilled over beech embers, with cocktails made at the bar.', 'Fleisch, Fisch und Gemüse, langsam über Buchenglut gegrillt, dazu Cocktails von der Bar.'),
-  ('fact.1.t', 'Prush ahu, çdo ditë', 'Beech embers, every day', 'Buchenglut, jeden Tag'),
+  ('fact.1.t', 'Gacë ahu, çdo ditë', 'Beech embers, every day', 'Buchenglut, jeden Tag'),
   ('fact.1.d', 'Ndezim zjarrin në mëngjes dhe gatuajmë gjithçka mbi të.', 'We light the fire in the morning and cook everything over it.', 'Wir entzünden das Feuer am Morgen und kochen alles darüber.'),
   ('fact.2.t', 'Menuja me çmime, online', 'The menu with prices, online', 'Die Karte mit Preisen, online'),
   ('fact.2.d', 'E dini çfarë do të paguani para se të vini.', 'You know what you’ll pay before you come.', 'Sie wissen vorher, was Sie zahlen.'),
   ('fact.3.t', 'Tavolina juaj, e sigurt', 'Your table, guaranteed', 'Ihr Tisch, garantiert'),
   ('fact.3.d', 'Rezervimi konfirmohet menjëherë dhe tavolina ju pret {hold} minuta.', 'Your booking is confirmed straight away and the table waits {hold} minutes for you.', 'Ihre Buchung wird sofort bestätigt und der Tisch wartet {hold} Minuten auf Sie.'),
   ('about.title', 'Zjarri është kuzhinieri ynë i parë.', 'Fire is our first chef.', 'Das Feuer ist unser erster Koch.'),
-  ('about.p1', 'Te Prush nuk ka sobë me gaz. Çdo pjatë kalon mbi prushin e drurit të ahut: mishi merr shijen e tymit, peshku mbetet i lëngshëm, perimet ëmbëlsohen.', 'There’s no gas stove at Prush. Every plate passes over beech embers: meat picks up the smoke, fish stays juicy, vegetables turn sweet.', 'Bei Prush gibt es keinen Gasherd. Jeder Teller geht über die Buchenglut: Fleisch nimmt den Rauch an, Fisch bleibt saftig, Gemüse wird süß.'),
+  ('about.p1', 'Te Gacë nuk ka sobë me gaz. Çdo pjatë kalon mbi prushin e drurit të ahut: mishi merr shijen e tymit, peshku mbetet i lëngshëm, perimet ëmbëlsohen.', 'There’s no gas stove at Gacë. Every plate passes over beech embers: meat picks up the smoke, fish stays juicy, vegetables turn sweet.', 'Bei Gacë gibt es keinen Gasherd. Jeder Teller geht über die Buchenglut: Fleisch nimmt den Rauch an, Fisch bleibt saftig, Gemüse wird süß.'),
   ('about.p2', 'Menuja është e shkurtër me qëllim. Blejmë çdo mëngjes nga fermerët e Kosovës dhe ndryshojmë pjatat sipas stinës.', 'The menu is short on purpose. We buy from Kosovo farmers every morning and change dishes with the seasons.', 'Die Karte ist bewusst kurz. Wir kaufen jeden Morgen bei Bauern aus Kosovo und wechseln die Gerichte mit den Jahreszeiten.'),
   ('menu.title', 'Çfarë ka sot në prush', 'What’s on the embers today', 'Heute auf der Glut'),
   ('menu.note', 'Çmimet janë në euro dhe përfshijnë TVSH-në. Na tregoni për alergjitë kur rezervoni.', 'Prices are in euro and include VAT. Tell us about allergies when you book.', 'Preise in Euro inklusive MwSt. Bitte nennen Sie uns Allergien bei der Buchung.'),

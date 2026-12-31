@@ -16,7 +16,7 @@ export const getSettings = cache(async () => {
   const rows = await sql<{ key: string; value: Record<string, unknown> }[]>`select key, value from settings`;
   const s = Object.fromEntries(rows.map((r) => [r.key, r.value]));
   return {
-    company: { name: "Prush", tagline: "Grill & Bar", city: "", address: "", email: "", phone: "", whatsapp: "", instagram: "", mapUrl: "", live: false, ...s.company },
+    company: { name: "Gacë", tagline: "Grill & Bar", city: "", address: "", email: "", phone: "", whatsapp: "", instagram: "", mapUrl: "", live: false, ...s.company },
     booking: { slotMinutes: 30, stay: 120, stayBig: 150, bigFrom: 5, lastSeating: 90, noticeMinutes: 60, daysAhead: 30, maxParty: 8, hold: 15, cancelMinutes: 0, ...s.booking },
     notify: { email: "", whatsapp: "", customerEmails: true, dailySummary: true, ...s.notify },
   };

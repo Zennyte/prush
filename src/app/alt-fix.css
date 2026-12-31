@@ -1,0 +1,3 @@
+html[data-mode=alt] .d-price, html[data-mode=alt] .visit h3, html[data-mode=alt] .ref { color: #9a5206; } html[data-mode=alt] :is(.btn-hot, .slot[aria-pressed="true"], .days button[aria-pressed="true"], .days button[aria-pressed="true"] *) { color: #2A0E02; background-color: transparent; } html[data-mode=alt] .btn-hot, html[data-mode=alt] .slot[aria-pressed="true"], html[data-mode=alt] .days button[aria-pressed="true"] { background: linear-gradient(100deg, #FFC26B, #FF8A45 55%, #F9632F); }
+html[data-mode=alt] .hours .is-today, html[data-mode=alt] .hours .is-today * { color: #8a4a06; }
+html[data-mode=alt] .tonight .tn-d { color: #FFC173; }

@@ -238,7 +238,7 @@ export async function saveTexts(fd: FormData) {
 const put = (key: string, v: object) => sql`insert into settings (key, value) values (${key}, ${sql.json(v as never)}) on conflict (key) do update set value = settings.value || excluded.value`;
 export async function saveSettings(fd: FormData) {
   const me = await requireAdmin("owner"), map = str(fd, "mapUrl", 500);
-  await put("company", { name: str(fd, "name", 40) || "Prush", tagline: str(fd, "tagline", 40), city: str(fd, "city", 40), address: str(fd, "address"), email: str(fd, "email", 120), phone: str(fd, "phone", 30), whatsapp: str(fd, "whatsapp", 30), instagram: str(fd, "instagram", 60).replace(/^@/, ""), mapUrl: /^https:\/\//.test(map) ? map : "", live: fd.get("live") === "on" });
+  await put("company", { name: str(fd, "name", 40) || "Gacë", tagline: str(fd, "tagline", 40), city: str(fd, "city", 40), address: str(fd, "address"), email: str(fd, "email", 120), phone: str(fd, "phone", 30), whatsapp: str(fd, "whatsapp", 30), instagram: str(fd, "instagram", 60).replace(/^@/, ""), mapUrl: /^https:\/\//.test(map) ? map : "", live: fd.get("live") === "on" });
   await log(me.id, "settings"); go("/admin/settings");
 }
 export async function saveNotify(fd: FormData) {
@@ -252,7 +252,7 @@ export async function testNotify(_p: State, fd: FormData): Promise<State> {
   const [s] = await sql<{ value: { email?: string; whatsapp?: string } }[]>`select value from settings where key = 'notify'`, ch = str(fd, "ch") === "whatsapp" ? "whatsapp" : "email";
   const to = String((ch === "email" ? s?.value.email : s?.value.whatsapp) || "").split(/[,;]+/).map((x) => x.trim()).filter(Boolean)[0];
   if (!to) return { error: _("Shkruani dhe ruani së pari adresën.", "Enter and save the address first.") };
-  const payload = ch === "email" ? mail(_("Provë nga Prush", "Test from Prush"), { title: _("Njoftimet funksionojnë", "Notifications work"), lead: _("Kështu do të merrni çdo rezervim të ri.", "This is how you will get every new booking."), buttons: [{ label: _("Hape panelin", "Open the panel"), href: siteUrl() + "/admin" }] })
+  const payload = ch === "email" ? mail(_("Provë nga Gacë", "Test from Gacë"), { title: _("Njoftimet funksionojnë", "Notifications work"), lead: _("Kështu do të merrni çdo rezervim të ri.", "This is how you will get every new booking."), buttons: [{ label: _("Hape panelin", "Open the panel"), href: siteUrl() + "/admin" }] })
     : { params: [_("Provë", "Test"), "ABC23", "—", "2", "—", "1"] };
   if (ch === "whatsapp" && !whatsappReady()) return { error: _("WhatsApp nuk është lidhur ende.", "WhatsApp is not connected yet.") };
   const [m] = await sql`insert into outbox (channel, kind, recipient, payload) values (${ch}, 'test', ${to}, ${sql.json(payload as never)}) returning id`;

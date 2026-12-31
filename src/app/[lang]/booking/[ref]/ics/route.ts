@@ -9,7 +9,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ lang: st
   const [b] = await sql`select * from bookings where ref = ${ref} and manage_token = ${token}`;
   if (!b) return new Response("Not found", { status: 404 });
   const place = [company.address, company.city].filter(Boolean).join(", ");
-  const body = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Prush//Booking//EN", "BEGIN:VEVENT", `UID:${b.id}@prush`, `DTSTAMP:${stamp(b.updated_at)}`, `DTSTART:${stamp(b.start_at)}`, `DTEND:${stamp(b.end_at)}`,
+  const body = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gacë//Booking//EN", "BEGIN:VEVENT", `UID:${b.id}@prush`, `DTSTAMP:${stamp(b.updated_at)}`, `DTSTART:${stamp(b.start_at)}`, `DTEND:${stamp(b.end_at)}`,
     `SUMMARY:${esc(`${company.name}: ${nPeople(l, b.party)} (${b.ref})`)}`, `LOCATION:${esc(place)}`, `DESCRIPTION:${esc(company.phone)}`, "BEGIN:VALARM", "TRIGGER:-PT3H", "ACTION:DISPLAY", `DESCRIPTION:${esc(company.name)}`, "END:VALARM", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
   return new Response(body, { headers: { "content-type": "text/calendar; charset=utf-8", "content-disposition": `attachment; filename="prush-${b.ref}.ics"`, "cache-control": "private, no-store" } });
 }

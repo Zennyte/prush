@@ -24,7 +24,7 @@ export async function sendEmail(to: string, m: Mail) {
     await tr.sendMail({ from, to, subject: m.subject, text: m.text, html: m.html, replyTo: m.replyTo || undefined });
   } else if (process.env.RESEND_API_KEY) {
     const r = await fetch("https://api.resend.com/emails", { method: "POST", signal: AbortSignal.timeout(15000), headers: { authorization: "Bearer " + process.env.RESEND_API_KEY, "content-type": "application/json" },
-      body: JSON.stringify({ from: process.env.MAIL_FROM || "Prush <onboarding@resend.dev>", to: [to], subject: m.subject, text: m.text, html: m.html, reply_to: m.replyTo || undefined }) });
+      body: JSON.stringify({ from: process.env.MAIL_FROM || "Gacë <onboarding@resend.dev>", to: [to], subject: m.subject, text: m.text, html: m.html, reply_to: m.replyTo || undefined }) });
     if (!r.ok) throw new Error(`Resend ${r.status}: ${(await r.text()).slice(0, 200)}`);
   } else throw new Error("not_configured");
 }

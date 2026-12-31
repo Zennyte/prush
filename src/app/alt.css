@@ -1,0 +1,56 @@
+/* Day look of this site, made by src-work/alt.py. Do not edit; corrections go in alt-fix.css */
+html[data-mode=alt]{color-scheme:light;--night:#fbf5f1;--text:#2b2823;--muted:#4c423a;--faint:rgba(61,45,30,0.15);--ember:#b73700;--gold:#b07622;--hot:linear-gradient(100deg, #b07710, #b64800 55%, #b51b00);--on-hot:#ffe2d5;--glass:rgba(237,219,211,0.58);--edge:inset 0 1px 0 rgba(65,47,28,0.22), inset 0 0 0 1px rgba(172,135,103,0.1);--bad:#b16b5b;--ok:#5e967b;--gl2:rgba(34,34,34,0.86);--gln2:rgba(250,250,250,0.1);--hink2:#f1f1f1}
+html[data-mode=alt] .pro,html[data-mode=alt] header:not(.on) .nav,html[data-mode=alt] .hero,html[data-mode=alt] header,html[data-mode=alt] .stage,html[data-mode=alt] .demo-bar,html[data-mode=alt] .wa-fab,html[data-mode=alt] .about figure{--night:#120C09;--text:#FBF4EC;--muted:#D8C8BA;--faint:rgba(255,226,200,.15);--ember:#FF7A3D;--gold:#FFC173;--hot:linear-gradient(100deg, #FFC26B, #FF8A45 55%, #F9632F);--on-hot:#2A0E02;--glass:rgba(44,27,19,.58);--edge:inset 0 1px 0 rgba(255,222,190,.22), inset 0 0 0 1px rgba(255,214,180,.1);--bad:#FFB3A1;--ok:#A9E3C6;color:var(--text);}
+html[data-mode=alt] body:not(.hero, .hero *, header *, .stage *)::before{background:radial-gradient(54vmax 34vmax at 74% 96%, rgba(182,0,0,0.42), transparent 70%), radial-gradient(46vmax 36vmax at 12% 62%, rgba(108,3,0,0.42), transparent 72%), radial-gradient(44vmax 34vmax at 84% 18%, rgba(225,152,122,0.42), transparent 72%), radial-gradient(40vmax 30vmax at 30% 8%, rgba(240,178,160,0.5), transparent 72%), var(--night)}
+html[data-mode=alt] em:not(.hero, .hero *, header *, .stage *){background:linear-gradient(100deg, #ae823c, #b64500 55%, #b92300)}
+html[data-mode=alt] .skip:not(.hero, .hero *, header *, .stage *){background:#222222;color:#fafafa}
+html[data-mode=alt] .btn-hot:not(.hero, .hero *, header *, .stage *)::before{background:radial-gradient(closest-side, #a89a6d, rgba(173,135,31,0))}
+html[data-mode=alt] .btn-line:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.12);color:#222222}
+html[data-mode=alt] .btn-line:hover:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.21)}
+html[data-mode=alt] .btn-red:not(.hero, .hero *, header *, .stage *){background:#860000;color:#222222}
+html[data-mode=alt] .btn[disabled]:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.13);color:#3f362f}
+html[data-mode=alt] .fire:not(.hero, .hero *, header *, .stage *){-webkit-mask-image:linear-gradient(#fafafa 86%, transparent);mask-image:linear-gradient(#fafafa 86%, transparent)}
+html[data-mode=alt] .now:not(.hero, .hero *, header *, .stage *){color:#39312b}
+html[data-mode=alt] .now:not(.hero, .hero *, header *, .stage *)::before{background:#7d675a}
+html[data-mode=alt] .now.is-open:not(.hero, .hero *, header *, .stage *)::before{background:#2f9567}
+html[data-mode=alt] .qty:not(.hero, .hero *, header *, .stage *){background:rgba(255,248,244,0.6)}
+html[data-mode=alt] .qty button:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.14)}
+html[data-mode=alt] .qty button:hover:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.26)}
+html[data-mode=alt] .slot:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.12)}
+@media (hover: hover){html[data-mode=alt] a.slot:hover:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .slot:not(:disabled):not([aria-pressed="true"]):hover:not(.hero, .hero *, header *, .stage *){background:rgba(183,55,0,0.34)}}
+html[data-mode=alt] .slot:disabled:not(.hero, .hero *, header *, .stage *){background:rgba(255,248,244,0.4);color:#73675f}
+html[data-mode=alt] .slot:disabled small:not(.hero, .hero *, header *, .stage *){color:#675a52}
+html[data-mode=alt] .seg button:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .seg a:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .seg label span:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.1)}
+html[data-mode=alt] .seg button:hover:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .seg a:hover:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .seg label:hover span:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.2)}
+html[data-mode=alt] .seg [aria-pressed="true"]:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .seg [aria-selected="true"]:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .seg input:checked + span:not(.hero, .hero *, header *, .stage *){background:#2f2820!important;color:#ffe2d5}
+html[data-mode=alt] .days:not(.hero, .hero *, header *, .stage *){scrollbar-color:rgba(61,45,30,0.3) transparent}
+html[data-mode=alt] .days button:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.1)}
+html[data-mode=alt] .days button:not(:disabled):hover:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.2)}
+html[data-mode=alt] .days button:disabled b:not(.hero, .hero *, header *, .stage *){color:#73675f}
+html[data-mode=alt] .days button:disabled :is(span, small):not(.hero, .hero *, header *, .stage *){color:#675a52}
+html[data-mode=alt] .none:not(.hero, .hero *, header *, .stage *){background:rgba(255,248,244,0.45)}
+html[data-mode=alt] .ticket:not(.hero, .hero *, header *, .stage *){background:rgba(255,248,244,0.5)}
+html[data-mode=alt] .ticket .wait:not(.hero, .hero *, header *, .stage *){color:#73675f}
+html[data-mode=alt] .field input:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .field textarea:not(.hero, .hero *, header *, .stage *){border:1px solid rgba(61,45,30,0.3);background:rgba(255,248,244,0.62);color:#222222}
+html[data-mode=alt] .field :not(.hero, .hero *, header *, .stage *)::placeholder{color:#6e6158}
+html[data-mode=alt] .field input:hover:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .field textarea:hover:not(.hero, .hero *, header *, .stage *){border-color:rgba(61,45,30,0.55)}
+html[data-mode=alt] .field input[aria-invalid="true"]:not(.hero, .hero *, header *, .stage *){border-color:#b54a39}
+html[data-mode=alt] .facts li:not(.hero, .hero *, header *, .stage *){border-top:1px solid rgba(176,116,68,0.42)}
+html[data-mode=alt] .dish:not(.hero, .hero *, header *, .stage *)::before{background:linear-gradient(90deg, #b07710, #b92300, transparent)}
+html[data-mode=alt] .dish .all:not(.hero, .hero *, header *, .stage *){color:#5f534a}
+html[data-mode=alt] .leaf:not(.hero, .hero *, header *, .stage *){color:#578f5e}
+html[data-mode=alt] .about-text p:not(.hero, .hero *, header *, .stage *){color:#3d352e}
+html[data-mode=alt] .visit p:not(.hero, .hero *, header *, .stage *){color:#3d352e}
+html[data-mode=alt] .status:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.15)}
+html[data-mode=alt] .status.confirmed:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .status.seated:not(.hero, .hero *, header *, .stage *){background:rgba(47,149,103,0.18)}
+html[data-mode=alt] .status.cancelled:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .status.no_show:not(.hero, .hero *, header *, .stage *){background:rgba(184,43,0,0.22);color:#ae7c6f}
+html[data-mode=alt] .prose:not(.hero, .hero *, header *, .stage *){color:#3d352e}
+html[data-mode=alt] footer a:not(.hero, .hero *, header *, .stage *){color:#39312b}
+@media (max-width: 1080px){html[data-mode=alt] .menu-btn:not(.hero, .hero *, header *, .stage *){background:rgba(61,45,30,0.12)}}
+@media (max-width: 760px){html[data-mode=alt] .book-bar:not(.hero, .hero *, header *, .stage *){background:rgba(246,233,228,0.82)}}
+@media (prefers-reduced-transparency: reduce){html[data-mode=alt] .glass:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .book-bar:not(.hero, .hero *, header *, .stage *),html[data-mode=alt] .stack:not(.hero, .hero *, header *, .stage *){background:#edddd6}}
+html[data-mode=alt] .pf-m:not(.hero, .hero *, header *, .stage *){background:#f4e3dc;color:#2b2823}
+
+html[data-mode=alt] .d-price, html[data-mode=alt] .visit h3, html[data-mode=alt] .ref { color: #9a5206; } html[data-mode=alt] :is(.btn-hot, .slot[aria-pressed="true"], .days button[aria-pressed="true"], .days button[aria-pressed="true"] *) { color: #2A0E02; background-color: transparent; } html[data-mode=alt] .btn-hot, html[data-mode=alt] .slot[aria-pressed="true"], html[data-mode=alt] .days button[aria-pressed="true"] { background: linear-gradient(100deg, #FFC26B, #FF8A45 55%, #F9632F); }
+html[data-mode=alt] .hours .is-today, html[data-mode=alt] .hours .is-today * { color: #8a4a06; }
+html[data-mode=alt] .tonight .tn-d { color: #FFC173; }
