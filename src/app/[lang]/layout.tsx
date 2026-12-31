@@ -1,5 +1,6 @@
 import "../site.css";
 import "../alt.css";
+import "../way.css";
 import { cookies } from "next/headers";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
