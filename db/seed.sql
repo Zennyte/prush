@@ -34,7 +34,7 @@ insert into menu_items (category_id, name_sq, name_en, name_de, desc_sq, desc_en
 insert into content (key, sq, en, de) values
   ('hero.title', 'Gatuar në *prush* druri.', 'Cooked over *wood* embers.', 'Über *Holzglut* gegart.'),
   ('hero.lead', 'Mish, peshk dhe perime të pjekura ngadalë mbi prush ahu, me koktej të bëra në vend.', 'Meat, fish and vegetables slow-grilled over beech embers, with cocktails made at the bar.', 'Fleisch, Fisch und Gemüse, langsam über Buchenglut gegrillt, dazu Cocktails von der Bar.'),
-  ('fact.1.t', 'Gacë ahu, çdo ditë', 'Beech embers, every day', 'Buchenglut, jeden Tag'),
+  ('fact.1.t', 'Prush ahu, çdo ditë', 'Beech embers, every day', 'Buchenglut, jeden Tag'),
   ('fact.1.d', 'Ndezim zjarrin në mëngjes dhe gatuajmë gjithçka mbi të.', 'We light the fire in the morning and cook everything over it.', 'Wir entzünden das Feuer am Morgen und kochen alles darüber.'),
   ('fact.2.t', 'Menuja me çmime, online', 'The menu with prices, online', 'Die Karte mit Preisen, online'),
   ('fact.2.d', 'E dini çfarë do të paguani para se të vini.', 'You know what you’ll pay before you come.', 'Sie wissen vorher, was Sie zahlen.'),
