@@ -12,3 +12,12 @@ header.first .grate { top: auto; bottom: 0; height: 104px; box-shadow: 0 -20px 6
 .hero-inner { position: relative; } .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 40%; z-index: -1; background: linear-gradient(0deg, rgb(14 8 6 / .88), rgb(14 8 6 / .55) 45%, transparent); pointer-events: none; } .hero .lead { background: none; } .grate .sh { display: none; }
 @media (max-width: 1080px) { .grate .lo { display: none; } .grate .sh { display: block; } }
 @media (min-width: 941px) and (max-width: 1250px) { .hero .tonight { flex-wrap: wrap; justify-content: center; gap: 14px 20px; } }
+
+/* with a mouse all the days are in view */
+@media (min-width: 921px) { .days { flex-wrap: wrap; overflow: visible; } .days button { flex: 1 0 72px; max-width: 110px; } }
+
+/* low laptop windows: the tables stay in the first view */
+@media (min-width: 1081px) and (max-height: 780px) { .hero-inner { padding-top: 92px; padding-bottom: 104px; gap: 14px; } .hero h1 { font-size: min(11.4vw, calc(var(--svh,1svh)*15)); } .hero .lead { margin-top: 8px; } }
+
+/* small phones: the notice stays on one line, so nothing under it moves */
+@media (max-width: 460px) { .demo-bar { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: min(13px, 3.350vw); padding-inline: 8px; } }
