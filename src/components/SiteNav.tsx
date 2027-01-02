@@ -5,6 +5,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import { t, type Lang } from "@/lib/i18n";
 import { Logo } from "./Logo";
 import { Prefs } from "./Prefs";
+import { Stay } from "./Stay";
 
 export function SiteNav({ lang, name, sub }: { lang: Lang; name: string; sub: string }) {
   const [down, setDown] = useState(false);
@@ -15,7 +16,7 @@ export function SiteNav({ lang, name, sub }: { lang: Lang; name: string; sub: st
   const links: [string, string][] = [[`/${lang}#menu`, t(lang, "nav_menu")], [`/${lang}#about`, t(lang, "nav_about")], [`/${lang}#visit`, t(lang, "nav_visit")], [`/${lang}/manage`, t(lang, "nav_manage")]];
   return (
     <header className={path === "/" + lang && !down ? "first" : ""}>
-      <div className="nav"><Link href={"/" + lang} aria-label={`${name} ${sub}`} style={{ textDecoration: "none" }}><Logo name={name} sub={sub} /></Link><Prefs lang={lang} path={path} q={q} base="night" /></div>
+      <div className="nav"><Link href={"/" + lang} aria-label={`${name} ${sub}`} style={{ textDecoration: "none" }}><Logo name={name} sub={sub} /></Link><Stay lang={lang} /><Prefs lang={lang} path={path} q={q} base="night" /></div>
       <nav className="grate" aria-label={t(lang, "menu")}>{links.map(([h, l]) => <Link key={h} href={h} aria-current={path === h ? "page" : undefined}><span>{l}</span></Link>)}<Link className="grate-go" href={`/${lang}/book`}><span className="lo">{t(lang, "nav_cta")}</span><span className="sh">{{ sq: "Rezervo", en: "Book", de: "Buchen" }[lang]}</span></Link></nav>
     </header>
   );
